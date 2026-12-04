@@ -1,0 +1,8 @@
+name = "Immersive Portal - CE"
+filename = "immersive_portals-6.1.3.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9189/677/immersive_portals-6.1.3.1.jar"
+hash-format = "sha512"
+hash = "4038f3b86da40276e1f2a50605ca08f82f288618e234d9893ce374404f4381a7bb3277f137e69befea547d2672662dd3f24a33b228ab3399d77f6502a150abca"
