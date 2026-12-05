@@ -80,6 +80,21 @@ hash = "def8d79c146b77af0b280ea1022ff441d74d9c432e387e9e70915f7db860600d"
 metafile = true
 
 [[files]]
+file = "mods/create-connected-1-3-4-mc1-21-1.pw.toml"
+hash = "eecb069e6adb38fc267ebab721b3d7edefcd553cce6d4313fe1a62439d3ef815"
+metafile = true
+
+[[files]]
+file = "mods/create-dragons-plus-1-11-9.pw.toml"
+hash = "b84ea3430cd8270c63f0a819167bf2320906949ea1e8a180aede4f6bf6c6577f"
+metafile = true
+
+[[files]]
+file = "mods/create-enchantment-industry-2-5-4b.pw.toml"
+hash = "3eb2fc0ff4774603a030433b924535e4904f51e5d7991a4b338ea661c18dede7"
+metafile = true
+
+[[files]]
 file = "mods/create-power-loader-2-0-5-mc1-21-1.pw.toml"
 hash = "17cd7ca7c92e7997fe249aa77c18af16d9651b65b49f190dc0c659e3aa986697"
 metafile = true
