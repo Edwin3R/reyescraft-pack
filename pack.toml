@@ -1,12 +1,12 @@
 name = "ReyesCraft 2026"
 author = "Edwin3R"
-version = "1.4.6"
+version = "1.4.7"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "7c5ef5cde254c27d062492e02c41ebcd4f7bebc90f22e17b8221d90d00db7fc2"
+hash = "b3ce77fa3d742cc734e65f5746807ad917469bc26788592bf436f51c3f663b03"
 
 [versions]
 minecraft = "1.21.1"
